@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "my-postgres": {
+      "command": "<absolute_path>\\venv\\Scripts\\python.exe",
+      "args": ["/absolute/path/to/postgres_mcp_server.py"],
+      "env": {
+        "POSTGRES_HOST": "localhost",
+        "POSTGRES_PORT": "5432",
+        "POSTGRES_USER": "your_username",
+        "POSTGRES_PASSWORD": "your_password",
+        "POSTGRES_DATABASES": "mydb1,mydb2,mydb3",
+        "QUERY_TIMEOUT": "30",
+        "MAX_ROWS": "1000"
+      },
+      "disabled": false,
+      "autoApprove": [
+        "list_databases",
+        "list_tables",
+        "get_table_schema"
+      ]
+    }
+  }
+}
